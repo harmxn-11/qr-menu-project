@@ -1,3 +1,3 @@
 git add .
-git commit -m %name
+git commit -m "changes made"
 git push origin main
